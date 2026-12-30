@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+*.bin
+*.pds
+probes/dist/
+.derive-deps/
+.derive-venv-wsl/
+.device-backups/
+.device-venv/
+.bb9900/
